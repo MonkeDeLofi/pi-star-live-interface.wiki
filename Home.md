@@ -40,7 +40,7 @@ Access via SSH / SCP
 A browser (Chrome recommended)
 
 ❤️ Credits & Contact
-Developed with love by Kfir Ben Zur – 4X5ZB 
+Developed with love by Kfir – 4X5ZB 
 If you'd like to contribute, suggest features, or just say hi — open an issue or reach me on DMR.
 📩 I would greatly appreciate any kind of feedback — even just a quick “thank you” is more than enough and keeps the motivation going!
 
